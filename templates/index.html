@@ -1,0 +1,64 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Flask Website</title>
+</head>
+
+<body style="background-color: lightblue;">
+
+    <h1>Welcome to Flask Application! {{data}}</h1>
+
+    <p>This HTML page is rendered using Python Flask.</p>
+
+    <h2>Student Details</h2>
+
+    <table border="1" cellpadding="10">
+        <tr>
+            <th>ID</th>
+            <th>Name</th>
+            <th>Department</th>
+        </tr>
+
+        <tr>
+            <td>1</td>
+            <td>Arun</td>
+            <td>ADS</td>
+        </tr>
+
+        <tr>
+            <td>2</td>
+            <td>Priya</td>
+            <td>CSE</td>
+        </tr>
+    </table>
+
+    <h2>Registration Form</h2>
+
+    <form>
+        Name:
+        <input type="text" placeholder="Enter name">
+        <br><br>
+
+        Email:
+        <input type="email" placeholder="Enter email">
+        <br><br>
+
+        Gender:
+        <input type="radio" name="gender"> Male
+        <input type="radio" name="gender"> Female
+        <br><br>
+
+        Department:
+        <select>
+            <option>ADS</option>
+            <option>CSE</option>
+            <option>IT</option>
+        </select>
+        <br><br>
+
+        <input type="submit" value="Register">
+    </form>
+
+</body>
+</html>
